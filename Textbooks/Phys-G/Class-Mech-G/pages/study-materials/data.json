@@ -1,0 +1,13 @@
+
+{
+  "content": "<p>Getting started (<a href=\"../../resources/mit12_620jf08_study01/index.html\">PDF</a>)</p>\n<p>Graphics in Scmutils (<a href=\"../../resources/mit12_620jf08_study02/index.html\">PDF</a>)</p>\n<p>Scmutils reference manual (<a href=\"../../resources/mit12_620jf08_study03/index.html\">PDF</a>)</p>\n<p>Poincaré equations: slides from Ses #22 (<a href=\"../../resources/mit12_620jf08_study04/index.html\">PDF</a>)</p>\n",
+  "content_type": "page",
+  "description": "This section provides study materials on classical mechanics, Poincaré equations, and the Scmutils system, an integrated library of procedures, embedded in the programming language Scheme, and intended to support teaching and research in mathematical physics and electrical engineering.",
+  "draft": false,
+  "iscjklanguage": false,
+  "learning_resource_types": [],
+  "ocw_type": "CourseSection",
+  "title": "Study Materials",
+  "uid": "d171c24f-2b40-d1b4-f66a-c7522f502ed7"
+}
+

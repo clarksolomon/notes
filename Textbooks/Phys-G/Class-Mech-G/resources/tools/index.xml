@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tools on MIT OpenCourseWare</title>
+    <link>/resources/tools/</link>
+    <description>Recent content in Tools on MIT OpenCourseWare</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="/resources/tools/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Tools</title>
+      <link>/pages/tools/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/pages/tools/data.json</guid>
+      <description>&lt;h3 id=&#34;scheme-mechanics-installation-for-gnulinux-or-mac-os-x&#34;&gt;Scheme Mechanics Installation for GNU/Linux or Mac OS X&lt;/h3&gt;&#xA;&#xA;&lt;p&gt;Installation (requires root access)&lt;/p&gt;&#xA;&lt;p&gt;All files will be installed in the subdirectory structure /usr/local/scmutils. The mechanics system has several parts:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;One part is the Scheme system itself. We provide a Scheme system as part of this distribution. It will install itself so as to not interfere with any other Scheme you may currently have. The installation will install a script named mechanics in /usr/local/bin that invokes the Scheme system that runs the mechanics system.&lt;/li&gt;&#xA;&lt;li&gt;The other part is Scmutils, the numerical and algebraic packages, written in Scheme, that we will use for the mechanics work.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;The installed system requires about 50 Megabytes of disk space.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

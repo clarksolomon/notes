@@ -1,0 +1,70 @@
+{
+  "course_description": "This course provides a graduate-level introduction to stellar astrophysics. It covers a variety of topics, ranging from stellar structure and evolution to galactic dynamics and dark matter.\n",
+  "course_description_html": "This course provides a graduate-level introduction to stellar astrophysics. It covers a variety of topics, ranging from stellar structure and evolution to galactic dynamics and dark matter.",
+  "course_image": {
+    "content": "9a67f4ce-f2d9-dbe9-258b-d862f4145b02",
+    "website": "8-901-astrophysics-i-spring-2006"
+  },
+  "course_image_metadata": {
+    "content_type": "resource",
+    "description": "An artist's vision of an exotic binary system illustrates how matter is drawn from the roughly solar-mass star into the black hole. (Image courtesy of M. Weiss (CXC), NASA on the Astronomy Picture of the Day Web site.)",
+    "draft": false,
+    "file": "/courses/8-901-astrophysics-i-spring-2006/9a67f4cef2d9dbe9258bd862f4145b02_8-901s06.jpg",
+    "file_size": 63667,
+    "file_type": "image/jpeg",
+    "image_metadata": {
+      "caption": "An artist's vision of an exotic binary system illustrates how matter is drawn from the roughly solar-mass star into the black hole. (Image courtesy of M. Weiss (CXC), NASA on the {{% resource_link \"a2c8e1fe-65f3-4462-ab83-25084a21ebb2\" \"Astronomy Picture of the Day\" %}} Web site.)",
+      "credit": "",
+      "image-alt": "Picture of a star orbiting a black hole."
+    },
+    "iscjklanguage": false,
+    "learning_resource_types": [],
+    "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "ocw_type": "OCWImage",
+    "resourcetype": "Image",
+    "title": "8-901s06.jpg",
+    "uid": "9a67f4ce-f2d9-dbe9-258b-d862f4145b02"
+  },
+  "course_image_thumbnail": {
+    "content": "8ad7611a-631e-54d4-7096-4806f9fd0425",
+    "website": "8-901-astrophysics-i-spring-2006"
+  },
+  "course_title": "Astrophysics I",
+  "department_numbers": [
+    "8"
+  ],
+  "extra_course_numbers": "",
+  "image_src": "./static_resources/9a67f4cef2d9dbe9258bd862f4145b02_8-901s06.jpg",
+  "instructors": [
+    {
+      "first_name": "Deepto",
+      "last_name": "Chakrabarty",
+      "middle_initial": "",
+      "salutation": "Prof.",
+      "title": "Prof. Deepto Chakrabarty",
+      "uid": "a16d0fec-adce-ec6a-10b1-d8153a7427e6",
+      "url": "https://ocw.mit.edu/search/?q=Prof.+Deepto+Chakrabarty"
+    }
+  ],
+  "learning_resource_types": [
+    "Problem Sets"
+  ],
+  "legacy_uid": "48009d69-3ebc-fa06-6ff5-e7d2023f7367",
+  "level": [
+    "Graduate"
+  ],
+  "primary_course_number": "8.901",
+  "site_short_id": "8.901-spring-2006",
+  "site_uid": "c263d112-c29d-4108-95f0-618b7f92fcf6",
+  "site_url_path": "courses/8-901-astrophysics-i-spring-2006",
+  "term": "Spring",
+  "title": "Course Metadata",
+  "topics": [
+    [
+      "Science",
+      "Physics",
+      "Astrophysics"
+    ]
+  ],
+  "year": "2006"
+}

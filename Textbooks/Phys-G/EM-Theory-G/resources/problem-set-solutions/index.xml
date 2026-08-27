@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Problem Set Solutions on MIT OpenCourseWare</title>
+    <link>/resources/problem-set-solutions/</link>
+    <description>Recent content in Problem Set Solutions on MIT OpenCourseWare</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="/resources/problem-set-solutions/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>solution1.pdf</title>
+      <link>/resources/solution1/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/solution1/data.json</guid>
+      <description>&lt;p&gt;Solution to conservation law in electromegnetism.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>solution10.pdf</title>
+      <link>/resources/solution10/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/solution10/data.json</guid>
+      <description>&lt;p&gt;Solution to retarded electromagnetic green?s function, energy balance in radiation.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>solution11.pdf</title>
+      <link>/resources/solution11/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/solution11/data.json</guid>
+      <description>&lt;p&gt;Solution to retarded fields, dipole radiation, antennas.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>solution12.pdf</title>
+      <link>/resources/solution12/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/solution12/data.json</guid>
+      <description>&lt;p&gt;Solution to scattering, radiation of relativistic particles.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>solution2.pdf</title>
+      <link>/resources/solution2/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/solution2/data.json</guid>
+      <description>&lt;p&gt;Solution to conservation laws, magnetic dipole.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>solution3.pdf</title>
+      <link>/resources/solution3/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/solution3/data.json</guid>
+      <description>&lt;p&gt;Solution to sacroscopic elctrodynamics, electromagnetic waves.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>solution4.pdf</title>
+      <link>/resources/solution4/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/solution4/data.json</guid>
+      <description>&lt;p&gt;Solution to electromagnetic waves in dispersive media.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>solution5.pdf</title>
+      <link>/resources/solution5/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/solution5/data.json</guid>
+      <description>&lt;p&gt;Solution to energy, forces and dispersion of the response function in dielectrics.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>solution6.pdf</title>
+      <link>/resources/solution6/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/solution6/data.json</guid>
+      <description>&lt;p&gt;Solution to EM in confined geometry: resonance cavities, transmission lines.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>solution7.pdf</title>
+      <link>/resources/solution7/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/solution7/data.json</guid>
+      <description>&lt;p&gt;Solution to Lagrangian and Hamiltonian dynamics review.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>solution8.pdf</title>
+      <link>/resources/solution8/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/solution8/data.json</guid>
+      <description>&lt;p&gt;Solution to special relativity review, relativistic dynamics.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>solution9.pdf</title>
+      <link>/resources/solution9/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/solution9/data.json</guid>
+      <description>&lt;p&gt;Solution to lorentz transformations of fields, relativistic dynamics.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,14 @@
+
+{
+  "content": "\n    <h3 id=\"course-meeting-times\">Course Meeting Times</h3>\n\n<p>Lectures: 2 sessions / week, 1.5 hours / session</p>\n<p>Recitations: 1 session / week, 1.5 hours / session</p>\n\n    <h3 id=\"description\">Description</h3>\n\n<p>The aim of the course is two-fold. First, we shall discuss topics of E&amp;M theory with emphasis on the relativistic effects and wave physics. Second, we shall try to provide a setting for reviewing the basic concepts of E&amp;M that should be useful for the students preparing to take General Exam, Part I.</p>\n\n    <h3 id=\"prerequisite\">Prerequisite</h3>\n\n<p><a     href=\"https://ocw.mit.edu/courses/8-07-electromagnetism-ii-fall-2012/\"  ><em>8.07 Electromagnetism II</em></a></p>\n\n    <h3 id=\"recommended-textbooks\">Recommended Textbooks</h3>\n\n<p>Schwinger, Julian, L. L. DeRaad Jr., K. A. Milton, W-Y Tsai. <em>Classical Electrodynamics</em>. Reading, Massachusetts: Perseus Book Group, 1998. ISBN: 9780738200569.</p>\n<p>Jackson, J. D. <em>Classical Electrodynamics.</em> New York: Wiley, 1998. ISBN: 9780471309321.</p>\n<p>Landau, L. D., and E. M. Lifshitz. <em>Classical Theory of Fields</em>. Oxford: Pergamon Press, 1975. ISBN: 9780080181769.</p>\n\n    <h3 id=\"homework-and-exams\">Homework and Exams</h3>\n\n<p>There will be problem sets assigned weekly, 12 in total, due on Wednesdays. The final exam will be closed book.</p>\n\n    <h3 id=\"grading\">Grading</h3>\n\n<p><table>\n<thead>\n<tr>\n<th>\n\nACTIVITIES\n</th>\n<th>\n\nPERCENTAGES\n</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>\n\nProblem Sets\n</td>\n<td>\n\n60%\n</td>\n</tr>\n<tr>\n<td>\n\nFinal Exam\n</td>\n<td>\n\n40%\n</td>\n</tr>\n</tbody>\n</table>\n</p>\n",
+  "content_type": "page",
+  "description": "This section includes course meeting times, prerequisites, course description, textbook, and grading policy.",
+  "draft": false,
+  "iscjklanguage": false,
+  "learning_resource_types": [],
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "ocw_type": "CourseSection",
+  "title": "Syllabus",
+  "uid": "54a98a45-2b78-4eb1-3ca9-4282933521f5"
+}
+

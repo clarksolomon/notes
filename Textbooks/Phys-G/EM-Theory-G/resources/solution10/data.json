@@ -1,0 +1,49 @@
+{
+  "audience": [],
+  "content": "<p>Solution to retarded electromagnetic green?s function, energy balance in radiation.</p>\n",
+  "content_type": "resource",
+  "description": "Solution to retarded electromagnetic green?s function, energy balance in radiation.",
+  "draft": false,
+  "file": "/courses/8-311-electromagnetic-theory-spring-2004/c6da78b2f2230a84dadfbd395949e2cf_solution10.pdf",
+  "file_size": 168621,
+  "file_type": "application/pdf",
+  "image_metadata": {
+    "caption": "",
+    "credit": "",
+    "image-alt": ""
+  },
+  "iscjklanguage": false,
+  "learning_resource_types": [
+    "Problem Set Solutions"
+  ],
+  "level": [],
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "ocw_type": "OCWFile",
+  "parent_title": "Assignments",
+  "parent_type": "CourseSection",
+  "parent_uid": "d69099d0-8599-2f5d-17ae-b9f79f728d07",
+  "resourcetype": "Document",
+  "title": "solution10.pdf",
+  "uid": "c6da78b2-f223-0a84-dadf-bd395949e2cf",
+  "video_files": {
+    "archive_url": "",
+    "video_captions_file": "",
+    "video_captions_resource": {
+      "content": "",
+      "website": "8-311-electromagnetic-theory-spring-2004"
+    },
+    "video_thumbnail_file": "",
+    "video_transcript_file": "",
+    "video_transcript_resource": {
+      "content": "",
+      "website": "8-311-electromagnetic-theory-spring-2004"
+    }
+  },
+  "video_metadata": {
+    "source": "",
+    "video_speakers": "",
+    "video_tags": "",
+    "youtube_description": "",
+    "youtube_id": ""
+  }
+}
