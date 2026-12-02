@@ -1,0 +1,49 @@
+{
+  "audience": [],
+  "content": "<p>This resource contains problem based on historical astronomy: fundamental length scales, Magnitudes (optical intensity).</p>\n",
+  "content_type": "resource",
+  "description": "This resource contains problem based on historical astronomy: fundamental length scales, Magnitudes (optical intensity).",
+  "draft": false,
+  "file": "/courses/8-901-astrophysics-i-spring-2006/fc974868b05dc2f2912de41d02b7c8a6_ps1.pdf",
+  "file_size": 83050,
+  "file_type": "application/pdf",
+  "image_metadata": {
+    "caption": "",
+    "credit": "",
+    "image-alt": ""
+  },
+  "iscjklanguage": false,
+  "learning_resource_types": [
+    "Problem Sets"
+  ],
+  "level": [],
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "ocw_type": "OCWFile",
+  "parent_title": "Assignments",
+  "parent_type": "CourseSection",
+  "parent_uid": "932b82d8-6726-547f-ef58-d30b27bd602c",
+  "resourcetype": "Document",
+  "title": "ps1.pdf",
+  "uid": "fc974868-b05d-c2f2-912d-e41d02b7c8a6",
+  "video_files": {
+    "archive_url": "",
+    "video_captions_file": "",
+    "video_captions_resource": {
+      "content": "",
+      "website": "8-901-astrophysics-i-spring-2006"
+    },
+    "video_thumbnail_file": "",
+    "video_transcript_file": "",
+    "video_transcript_resource": {
+      "content": "",
+      "website": "8-901-astrophysics-i-spring-2006"
+    }
+  },
+  "video_metadata": {
+    "source": "",
+    "video_speakers": "",
+    "video_tags": "",
+    "youtube_description": "",
+    "youtube_id": ""
+  }
+}

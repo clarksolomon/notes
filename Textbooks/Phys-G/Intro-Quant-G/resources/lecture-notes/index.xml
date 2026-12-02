@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Lecture Notes on MIT OpenCourseWare</title>
+    <link>/resources/lecture-notes/</link>
+    <description>Recent content in Lecture Notes on MIT OpenCourseWare</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="/resources/lecture-notes/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Lecture Notes</title>
+      <link>/pages/lecture-notes/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/pages/lecture-notes/data.json</guid>
+      <description>&lt;p&gt;&lt;table&gt;&#xA;&#xA;&lt;thead&gt;&#xA;&#xA;&lt;tr&gt;&#xA;&#xA;&lt;th&gt;&#xA;&#xA;Lec #&#xA;&lt;/th&gt;&#xA;&#xA;&lt;th&gt;&#xA;&#xA;TOPICS&#xA;&lt;/th&gt;&#xA;&lt;/p&gt;&#xA;&lt;/tr&gt;&#xA;&#xA;&lt;p&gt;&lt;/thead&gt;&#xA;&#xA;&lt;tr&gt;&#xA;&#xA;&lt;td&gt;&#xA;&#xA;1-4&#xA;&lt;/td&gt;&#xA;&#xA;&lt;td&gt;&#xA;&#xA;&lt;em&gt;Experimental Evidence for Quantum Mechanics&lt;/em&gt; (&lt;a href=&#34;../../resources/sec1/index.html&#34;&gt;PDF&lt;/a&gt;)&lt;/p&gt;&#xA;&lt;p&gt;Polarization of Light&lt;/p&gt;&#xA;&lt;p&gt;Single Molecule Fluorescence&#xA;&lt;/td&gt;&#xA;&lt;/p&gt;&#xA;&lt;p&gt;&lt;/tr&gt;&#xA;&#xA;&lt;tr&gt;&#xA;&#xA;&lt;td&gt;&#xA;&#xA;5-7&#xA;&lt;/td&gt;&#xA;&#xA;&lt;td&gt;&#xA;&#xA;&lt;em&gt;The Machinery of Quantum Mechanics&lt;/em&gt; (&lt;a href=&#34;../../resources/sec2/index.html&#34;&gt;PDF&lt;/a&gt;)&lt;/p&gt;&#xA;&lt;p&gt;Hilbert Space&lt;/p&gt;&#xA;&lt;p&gt;State Vectors&lt;/p&gt;&#xA;&lt;p&gt;Bra-Ket&lt;/p&gt;&#xA;&lt;p&gt;Operators and Eigenvalues&#xA;&lt;/td&gt;&#xA;&lt;/p&gt;&#xA;&lt;p&gt;&lt;/tr&gt;&#xA;&#xA;&lt;tr&gt;&#xA;&#xA;&lt;td&gt;&#xA;&#xA;8-12&#xA;&lt;/td&gt;&#xA;&#xA;&lt;td&gt;&#xA;&#xA;&lt;em&gt;Exactly Solvable Problems&lt;/em&gt; (&lt;a href=&#34;../../resources/sec3/index.html&#34;&gt;PDF&lt;/a&gt;)&lt;/p&gt;&#xA;&lt;p&gt;Operators and States in Real Space&lt;/p&gt;&#xA;&lt;p&gt;Harmonic Oscillator&lt;/p&gt;&#xA;&lt;p&gt;Position Representation and Wave Mechanics&lt;/p&gt;&#xA;&lt;p&gt;Piecewise Constant Potentials&#xA;&lt;/td&gt;&#xA;&lt;/p&gt;&#xA;&lt;p&gt;&lt;/tr&gt;&#xA;&#xA;&lt;tr&gt;&#xA;&#xA;&lt;td&gt;&#xA;&#xA;13-15&#xA;&lt;/td&gt;&#xA;&#xA;&lt;td&gt;&#xA;&#xA;&lt;em&gt;Matrix Mechanics&lt;/em&gt; (&lt;a href=&#34;../../resources/sec4/index.html&#34;&gt;PDF&lt;/a&gt;)&lt;/p&gt;&#xA;&lt;p&gt;Vector Representation of States&lt;/p&gt;&#xA;&lt;p&gt;Matrices as Operators&lt;/p&gt;&#xA;&lt;p&gt;Interesting Matrix Properties&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sec1.pdf</title>
+      <link>/resources/sec1/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/sec1/data.json</guid>
+      <description>&lt;p&gt;This resource contains information on polarization of light.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sec10.pdf</title>
+      <link>/resources/sec10/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/sec10/data.json</guid>
+      <description>&lt;p&gt;This resource contains information on Hamiltonian.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sec11.pdf</title>
+      <link>/resources/sec11/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/sec11/data.json</guid>
+      <description>&lt;p&gt;This resource contains information on the product basis, symmetry under exchange, and two electron atoms.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sec12.pdf</title>
+      <link>/resources/sec12/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/sec12/data.json</guid>
+      <description>&lt;p&gt;This resource contains information on the adiabatic approximation, the coupled channel, hamiltonian, Non-adiabatic effects, diabatic states, and electron transfer.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sec13.pdf</title>
+      <link>/resources/sec13/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/sec13/data.json</guid>
+      <description>&lt;p&gt;This resource contains information on minimal atomic orbital basis, molecular orbital picture, and valence bond picture.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sec2.pdf</title>
+      <link>/resources/sec2/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/sec2/data.json</guid>
+      <description>&lt;p&gt;This resource contains information on hilbert space,and operators and eigenvalues.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sec3.pdf</title>
+      <link>/resources/sec3/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/sec3/data.json</guid>
+      <description>&lt;p&gt;This resource contains information on operators and states in real space, and the harmonic oscillator.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sec4.pdf</title>
+      <link>/resources/sec4/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/sec4/data.json</guid>
+      <description>&lt;p&gt;This resource contains information on vectors, matrices, and discrete variable representation (DVR).&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sec5.pdf</title>
+      <link>/resources/sec5/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/sec5/data.json</guid>
+      <description>&lt;p&gt;This resource contains information on energy eigenstates are stationary states, the propagator governs time evolution, matrix representations of the propagator, and inversion of the ammonia molecule.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sec6.pdf</title>
+      <link>/resources/sec6/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/sec6/data.json</guid>
+      <description>&lt;p&gt;This resource contains information on rotations, commutation relations, and eigenstates.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sec7.pdf</title>
+      <link>/resources/sec7/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/sec7/data.json</guid>
+      <description>&lt;p&gt;This resource contains information on spherical polar coordinates, orbital angular momentum operators, spherical harmonics, and the radial equation.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sec8.pdf</title>
+      <link>/resources/sec8/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/sec8/data.json</guid>
+      <description>&lt;p&gt;This resource contains information on coupled and uncoupled bases, recursion relations, and the triangle rule.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>sec9.pdf</title>
+      <link>/resources/sec9/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/sec9/data.json</guid>
+      <description>&lt;p&gt;This resource contains information on spherical tensors, and  spherical tensor operators.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

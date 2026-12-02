@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Readings on MIT OpenCourseWare</title>
+    <link>/resources/readings/</link>
+    <description>Recent content in Readings on MIT OpenCourseWare</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="/resources/readings/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Readings</title>
+      <link>/pages/readings/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/pages/readings/data.json</guid>
+      <description>&lt;h3 id=&#34;textbooks&#34;&gt;Textbooks&lt;/h3&gt;&#xA;&#xA;&lt;p&gt;Hansen, Carl J., Steven D. Kawaler, and Virginia Trimble. &lt;em&gt;Stellar Interiors: Physical Principles, Structure and Evolution&lt;/em&gt;. New York, NY: Springer, 2004. ISBN: 9780387200897.&lt;/p&gt;&#xA;&lt;p&gt;Carroll, Bradley W., and Dale A. Ostlie. &lt;em&gt;An Introduction to Modern Astrophysics&lt;/em&gt;. Reading, MA: Addison-Wesley Pub., 1995. ISBN: 9780201547306.&lt;/p&gt;&#xA;&lt;p&gt;Kippenhahn, Rudolf, and Alfred Weigert. &lt;em&gt;Stellar Structure and Evolution&lt;/em&gt;. New York, NY: Springer-Verlag, 1990. ISBN: 9780387502113.&lt;/p&gt;&#xA;&lt;p&gt;Shapiro, Stuart L., and Saul A. Teukolsky. &lt;em&gt;Black Holes, White Dwarfs, and Neutron Stars&lt;/em&gt;. New York, NY: Wiley, 1983. ISBN: 9780471873167.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

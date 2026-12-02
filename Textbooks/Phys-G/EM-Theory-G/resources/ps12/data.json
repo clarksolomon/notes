@@ -1,0 +1,49 @@
+{
+  "audience": [],
+  "content": "<p>Electromagnetic wave scattering, impulsive radiation, radiation after nuclear reaction, relativistic electron in a capacitor, relativistic circular motion.</p>\n",
+  "content_type": "resource",
+  "description": "Electromagnetic wave scattering, impulsive radiation, radiation after nuclear reaction, relativistic electron in a capacitor, relativistic circular motion.",
+  "draft": false,
+  "file": "/courses/8-311-electromagnetic-theory-spring-2004/c01d3a823c8242fbd368800e49c3642b_ps12.pdf",
+  "file_size": 76823,
+  "file_type": "application/pdf",
+  "image_metadata": {
+    "caption": "",
+    "credit": "",
+    "image-alt": ""
+  },
+  "iscjklanguage": false,
+  "learning_resource_types": [
+    "Problem Sets"
+  ],
+  "level": [],
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "ocw_type": "OCWFile",
+  "parent_title": "Assignments",
+  "parent_type": "CourseSection",
+  "parent_uid": "d69099d0-8599-2f5d-17ae-b9f79f728d07",
+  "resourcetype": "Document",
+  "title": "ps12.pdf",
+  "uid": "c01d3a82-3c82-42fb-d368-800e49c3642b",
+  "video_files": {
+    "archive_url": "",
+    "video_captions_file": "",
+    "video_captions_resource": {
+      "content": "",
+      "website": "8-311-electromagnetic-theory-spring-2004"
+    },
+    "video_thumbnail_file": "",
+    "video_transcript_file": "",
+    "video_transcript_resource": {
+      "content": "",
+      "website": "8-311-electromagnetic-theory-spring-2004"
+    }
+  },
+  "video_metadata": {
+    "source": "",
+    "video_speakers": "",
+    "video_tags": "",
+    "youtube_description": "",
+    "youtube_id": ""
+  }
+}

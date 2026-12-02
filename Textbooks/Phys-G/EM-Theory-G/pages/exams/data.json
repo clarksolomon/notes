@@ -1,0 +1,16 @@
+
+{
+  "content": "<p>Final Exam (<a href=\"../../resources/final/index.html\">PDF</a>)</p>\n<p>Final Exam Solution (<a href=\"../../resources/final_solution/index.html\">PDF</a>)</p>\n",
+  "content_type": "page",
+  "description": "",
+  "draft": false,
+  "iscjklanguage": false,
+  "learning_resource_types": [
+    "Exams"
+  ],
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "ocw_type": "CourseSection",
+  "title": "Exams",
+  "uid": "c66a081b-22ea-63e4-9800-a8d56f1232dc"
+}
+

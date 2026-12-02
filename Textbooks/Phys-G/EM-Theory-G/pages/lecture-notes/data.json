@@ -1,0 +1,16 @@
+
+{
+  "content": "<p>This course is taught primarily from the textbooks listed in the <a href=\"../../pages/syllabus/index.html\">syllabus</a>. Below are the instructor&rsquo;s supplemental notes which he provided to his students. The notes correspond to the lecture listed in the table below.</p>\n<p><table>\n\n<thead>\n\n<tr>\n\n<th>\n\nSES#\n</th>\n\n<th>\n\nTOPICS\n</th>\n</p>\n</tr>\n\n<p></thead>\n\n<tr>\n\n<td>\n\n9\n</td>\n\n<td>\n\nWave Guides (<a href=\"../../resources/wave_guides/index.html\">PDF</a>)\n</td>\n</p>\n<p></tr>\n\n<tr>\n\n<td>\n\n16\n</td>\n\n<td>\n\nField Oscillators (<a href=\"../../resources/field_osc/index.html\">PDF</a>)\n</td>\n</p>\n<p></tr>\n\n<tr>\n\n<td>\n\n17\n</td>\n\n<td>\n\nPower Spectrum of Radiation (<a href=\"../../resources/power_spec/index.html\">PDF</a>)\n</td>\n</p>\n<p></tr>\n\n<tr>\n\n<td>\n\n24\n</td>\n\n<td>\n\nCharge Moving in a Dielectric (<a href=\"../../resources/charge_mov/index.html\">PDF</a>)\n</td>\n</p>\n</tr>\n\n</table>\n\n",
+  "content_type": "page",
+  "description": "",
+  "draft": false,
+  "iscjklanguage": false,
+  "learning_resource_types": [
+    "Lecture Notes"
+  ],
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "ocw_type": "CourseSection",
+  "title": "Lecture Notes",
+  "uid": "ef94d465-9044-a669-9f5c-7379f705edc3"
+}
+

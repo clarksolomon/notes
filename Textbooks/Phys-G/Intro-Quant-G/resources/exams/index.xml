@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Exams on MIT OpenCourseWare</title>
+    <link>/resources/exams/</link>
+    <description>Recent content in Exams on MIT OpenCourseWare</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="/resources/exams/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Exams</title>
+      <link>/pages/exams/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/pages/exams/data.json</guid>
+      <description>&lt;p&gt;Both exams are open-book, open-notes, but you should not consult other people about the exam questions. The mid-term exam is a take-home exam, and the final exam is administered in class.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Mid-term Exam (&lt;a href=&#34;../../resources/midterm/index.html&#34;&gt;PDF&lt;/a&gt;)&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Practice Final Exam (&lt;a href=&#34;../../resources/final2004/index.html&#34;&gt;PDF&lt;/a&gt;)&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>final2004.pdf</title>
+      <link>/resources/final2004/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/final2004/data.json</guid>
+      <description>&lt;p&gt;This resource is a practice final exam and it contains 5 questions on hamiltonian operators.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>midterm.pdf</title>
+      <link>/resources/midterm/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/midterm/data.json</guid>
+      <description>&lt;p&gt;This resource is a midterm exam and it contains 3 questions on wave functions.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>vssver.scc</title>
+      <link>/resources/vssver/data.json</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/resources/vssver/data.json</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

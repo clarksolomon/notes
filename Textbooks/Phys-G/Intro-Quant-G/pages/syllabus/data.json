@@ -1,0 +1,13 @@
+
+{
+  "content": "\n    <h3 id=\"course-meeting-times\">Course Meeting Times</h3>\n\n<p>Lectures: Three sessions / week, 1 hour / session</p>\n<p>Recitations: One session / week, 1 hour / session</p>\n\n    <h3 id=\"recommended-textbook\">Recommended Textbook</h3>\n\n<p>Cohen-Tannoudji, C., F. Laloë, and B. Diu. <em>Quantum Mechanics</em>. Vols. 1 and 2. New York, NY: John Wiley &amp; Sons, 2006. ISBN: 9780471569527.</p>\n\n    <h3 id=\"alternative-textbooks\">Alternative Textbooks</h3>\n\n<p>Shankar, R. <em>Principles of Quantum Mechanics</em>. 2nd ed. New York, NY: Springer-Verlag, 1994. ISBN: 9780306447907.</p>\n<p>Sakurai, J. J. <em>Modern Quantum Mechanics</em>. Boston, MA: Addison-Wesley, 1994. ISBN: 9780201539295.</p>\n<p>Karplus, Martin, and Porter. <em>Atoms and Molecules</em>. Boston, MA: Addison-Wesley, 1970. ISBN: 9780805352184.</p>\n\n    <h3 id=\"grading\">Grading</h3>\n\n<p><table>\n\n<thead>\n\n<tr>\n\n<th>\n\nACTIVITIES\n</th>\n\n<th>\n\nPERCENTAGES\n</th>\n</p>\n</tr>\n\n<p></thead>\n\n<tr>\n\n<td>\n\nHomework\n</td>\n\n<td>\n\n30%\n</td>\n</p>\n<p></tr>\n\n<tr>\n\n<td>\n\nClass Participation/Quizzes\n</td>\n\n<td>\n\n10%\n</td>\n</p>\n<p></tr>\n\n<tr>\n\n<td>\n\nMid-term Exam (Take Home)\n</td>\n\n<td>\n\n25%\n</td>\n</p>\n<p></tr>\n\n<tr>\n\n<td>\n\nFinal Exam (In Class)\n</td>\n\n<td>\n\n35%\n</td>\n</p>\n</tr>\n\n</table>\n\n<p>You are welcome to work together on the Homework assignments, with the understanding that the final product reflects your understanding of the problem and not anything you&rsquo;ve copied from someone else. Both the exams will be open-book, open-notes but you should not consult other people about the exam questions. Quizzes will not be announced ahead of time, and no make-ups will be given. Hence attending class is highly recommended.</p>\n",
+  "content_type": "page",
+  "description": "The syllabus section contains an overview  of recommended textbooks, alternative textbooks for the course, and grading criteria.",
+  "draft": false,
+  "iscjklanguage": false,
+  "learning_resource_types": [],
+  "ocw_type": "CourseSection",
+  "title": "Syllabus",
+  "uid": "2de9800e-f7e0-7538-f5e8-1c33f7df100c"
+}
+
