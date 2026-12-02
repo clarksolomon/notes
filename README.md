@@ -1,6 +1,5 @@
 # Notes Directory
 
-Solomon Clark
 Email sclark@cpi.com
 
 Repository to keep and update work/school notes
